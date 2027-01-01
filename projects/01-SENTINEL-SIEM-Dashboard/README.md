@@ -13,7 +13,7 @@ The project combines synthetic cybersecurity data generation with AI-assisted ap
 
 ## Dashboard Preview
 
-![SENTINEL Dashboard Overview](screenshots/01-overview.png)
+![SENTINEL Dashboard Overview](Screenshots/01-overview.png)
 
 ## Dashboard Features
 
@@ -21,37 +21,37 @@ SENTINEL contains six primary dashboard sections:
 
 ### 01. Security Overview
 
-![Security Overview](screenshots/01-overview.png)
+![Security Overview](Screenshots/01-overview.png)
 
 Provides a high-level view of the simulated security environment, including event metrics, alert information, severity distribution, and activity trends.
 
 ### 02. Network Activity
 
-![Network Activity](screenshots/02-network-activity.png)
+![Network Activity](Screenshots/02-network-activity.png)
 
 Explores network traffic and communication patterns through protocol distribution, destination ports, originating IP addresses, and traffic volume.
 
 ### 03. Authentication
 
-![Authentication](screenshots/03-authentication.png)
+![Authentication](Screenshots/03-authentication.png)
 
 Provides visibility into authentication activity, including successful and failed login attempts, suspicious access patterns, and account-related events.
 
 ### 04. Threat Intelligence
 
-![Threat Intelligence](screenshots/04-threat-intelligence.png)
+![Threat Intelligence](Screenshots/04-threat-intelligence.png)
 
 Presents security alert information, MITRE ATT&CK tactic classifications, detection activity, and alert lifecycle information.
 
 ### 05. Event Explorer
 
-![Event Explorer](screenshots/05-event-explorer.png)
+![Event Explorer](Screenshots/05-event-explorer.png)
 
 Provides an interface for searching, filtering, sorting, and inspecting individual security event records.
 
 ### 06. Data Management
 
-![Data Management](screenshots/06-data-management.png)
+![Data Management](Screenshots/06-data-management.png)
 
 Supports CSV dataset uploads, data validation, dataset management, and exporting filtered event records.
 
