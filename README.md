@@ -59,3 +59,5 @@ The goal is to demonstrate practical AI application, technical problem-solving, 
 ---
 
 **Status:** In Progress — Google AI Professional Certificate
+
+*Uzi, 2027*
