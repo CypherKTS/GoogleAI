@@ -12,7 +12,7 @@ Each project documents its objectives, development process, technologies used, a
 
 ## Featured Projects
 
-### 01. SENTINEL — Security Intelligence & Network Monitoring Dashboard (SIEM)
+### [01. SENTINEL — Security Intelligence & Network Monitoring Dashboard (SIEM)](https://github.com/CypherKTS/GoogleAI/tree/main/projects/01-SENTINEL-SIEM-Dashboard)
 
 An AI-assisted cybersecurity analytics vibecoding project featuring a simulated SIEM dashboard. The project combines synthetic cybersecurity data generation, prompt engineering, and AI-assisted application development to create an interactive security event visualization platform.
 
